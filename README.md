@@ -367,15 +367,7 @@ This package is open-sourced software licensed under the [MIT License](LICENSE).
 
 ---
 
-<div align="center">
-
-<a href="https://github.com/amit-eiitech">
-    <img src="https://github.com/amit-eiitech.png"
-         width="56"
-         height="56"
-         alt="Amit Haldar"
-         style="border-radius: 50%;">
-</a>
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
 
 **Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
 
@@ -383,5 +375,5 @@ From [Eii Tech Solutions](https://eiitechsolutions.com)
 
 If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/filament-turnstile)!
 
-</div>
+
 
