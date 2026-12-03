@@ -2,18 +2,18 @@
 
 ### Keep bots out. Keep your Filament application protected.
 
-<p align="center">
+<div align="center">
   <img src="docs/images/filament-turnstile-banner.png" alt="Eii Filament Turnstile - Cloudflare Turnstile for Filament 5">
-</p>
+</div>
 
-<p align="center">
+<div align="center">
   <a href="https://packagist.org/packages/eii/filament-turnstile"><img src="https://img.shields.io/packagist/v/eii/filament-turnstile?style=flat-square&color=blue" alt="Latest Version"></a>
   <a href="https://packagist.org/packages/eii/filament-turnstile"><img src="https://img.shields.io/packagist/dt/eii/filament-turnstile?style=flat-square&color=success" alt="Total Downloads"></a>
   <a href="https://packagist.org/packages/eii/filament-turnstile"><img src="https://img.shields.io/packagist/l/eii/filament-turnstile?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2+">
   <img src="https://img.shields.io/badge/Filament-5.x-FDAE4B?style=flat-square" alt="Filament 5">
   <a href="https://github.com/amit-eiitech/filament-turnstile"><img src="https://img.shields.io/github/stars/amit-eiitech/filament-turnstile?style=flat-square" alt="GitHub Stars"></a>
-</p>
+</div>
 
 **Eii Filament Turnstile** brings Cloudflare Turnstile bot protection directly into your Filament 5 application.
 
@@ -367,12 +367,21 @@ This package is open-sourced software licensed under the [MIT License](LICENSE).
 
 ---
 
-<p align="center">
-  **Developed with ❤️ by Eii Tech Solutions**
-  
-  <a href="https://eiitechsolutions.com">eiitechsolutions.com</a>
-</p>
+<div align="center">
 
-<p align="center">
-  If you find this package useful, consider giving it a ⭐ on GitHub!
-</p>
+<a href="https://github.com/amit-eiitech">
+    <img src="https://github.com/amit-eiitech.png"
+         width="56"
+         height="56"
+         alt="Amit Haldar"
+         style="border-radius: 50%;">
+</a>
+
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/filament-turnstile)!
+
+</div>
+
